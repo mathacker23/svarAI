@@ -1,0 +1,23 @@
+# SvarAI — Raga Tutor & Pitch Coach
+# Install: pip install -r requirements.txt
+
+# ── Audio processing ────────────────────────────────────────────────────────
+librosa>=0.10.0
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.0
+
+# ── Web API ─────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+aiofiles>=23.2.0
+
+# ── Firebase Firestore ──────────────────────────────────────────────────────
+firebase-admin>=6.5.0
+
+# ── AI Tutor (Gemini API) ───────────────────────────────────────────────────
+google-genai>=1.0.0
+
+# ── Environment config ──────────────────────────────────────────────────────
+python-dotenv>=1.0.0
